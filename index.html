@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#14243b">
+  <meta name="description" content="Igreja Batista Morada de Camburi — uma família para pertencer. Conheça nossa programação e participe.">
+  <title>Igreja Batista Morada de Camburi</title>
+  <style>
+    :root{--navy:#14243b;--navy2:#1c3150;--gold:#d8ad45;--cream:#f7f5ef;--ink:#172338;--muted:#687487;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+    a{color:inherit}
+    .topbar{background:var(--navy);color:#fff;padding:12px 20px;text-align:center;font-size:.9rem}
+    header{background:linear-gradient(135deg,var(--navy),#203956);color:#fff;padding:26px 20px 58px}
+    .wrap{width:min(1080px,100% - 36px);margin:auto}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:13px;text-decoration:none;font-weight:700;letter-spacing:.2px}
+    .brand img{width:58px;height:58px;object-fit:cover;border-radius:50%;border:2px solid var(--gold);background:var(--navy)}
+    .brand span{max-width:230px;line-height:1.2}
+    .navlinks{display:flex;gap:22px;align-items:center;font-size:.92rem}
+    .navlinks a{text-decoration:none;color:#e8edf4}.navlinks a:hover{color:var(--gold)}
+    .hero{padding:66px 0 18px;max-width:760px}
+    .eyebrow{color:var(--gold);text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700}
+    h1{font-size:clamp(2.2rem,6vw,4.1rem);line-height:1.08;margin:13px 0 18px}
+    .hero p{font-size:1.12rem;color:#e1e8f0;max-width:620px;margin:0 0 27px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 19px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid transparent;transition:.2s}
+    .btn.gold{background:var(--gold);color:#172338}.btn.gold:hover{background:#edc967;transform:translateY(-2px)}
+    .btn.outline{border-color:#8797ab;color:#fff}.btn.outline:hover{border-color:var(--gold);color:var(--gold)}
+    main{padding:0 0 64px}
+    .quick{margin-top:-27px;position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .quick a{background:#fff;border:1px solid #e9e5db;border-radius:15px;padding:17px 12px;text-align:center;text-decoration:none;font-weight:700;box-shadow:0 8px 24px #14243b0c}
+    .quick a span{display:block;font-size:1.35rem;margin-bottom:5px}
+    section{padding:62px 0 0}
+    .section-head{text-align:center;margin:0 auto 28px;max-width:650px}
+    .section-head .eyebrow{color:#a77b1c}
+    h2{font-size:clamp(1.7rem,4vw,2.4rem);line-height:1.2;margin:8px 0 10px;color:var(--navy)}
+    .section-head p{margin:0;color:var(--muted)}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card{background:#fff;border:1px solid #e9e5db;border-radius:18px;padding:25px;box-shadow:0 8px 24px #14243b08}
+    .card .icon{font-size:1.7rem}
+    .card h3{margin:8px 0 5px;color:var(--navy);font-size:1.18rem}
+    .card p{margin:0;color:var(--muted)}
+    .time{font-size:1.8rem;font-weight:800;color:#a77b1c;margin-top:8px}
+    .donate{background:var(--navy);color:#fff;border-radius:22px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .donate h2{color:#fff;margin-top:5px}.donate p{color:#d9e1eb;max-width:590px;margin-bottom:0}
+    .donate .eyebrow{color:var(--gold)}
+    .notice{font-size:.86rem;color:#e4eaf1;margin-top:12px}
+    .contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+    .address{font-size:1.05rem;font-weight:700;color:var(--navy)}
+    .socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+    .socials a{background:#f4f1e9;border:1px solid #e7e0d1;border-radius:999px;padding:10px 14px;text-decoration:none;font-weight:700;font-size:.92rem}
+    .socials a:hover{background:#eee4ca}
+    footer{background:#0e1b2e;color:#d9e1eb;padding:30px 20px;text-align:center;font-size:.9rem}
+    footer strong{color:var(--gold)}
+    @media(max-width:760px){.navlinks{display:none}.hero{padding-top:48px}.quick{grid-template-columns:repeat(2,1fr)}.cards,.contact-grid{grid-template-columns:1fr}.donate{display:block;padding:27px}.donate .btn{margin-top:20px}.brand span{font-size:.92rem}}
+  </style>
+</head>
+<body>
+  <div class="topbar">Você é bem-vindo aqui. Será uma alegria receber você!</div>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="#">
+          <img src="assets/logo-morada.jpg" alt="Símbolo da Igreja Batista Morada de Camburi">
+          <span>Igreja Batista<br>Morada de Camburi</span>
+        </a>
+        <div class="navlinks">
+          <a href="#programacao">Programação</a><a href="#contribua">Dízimos e ofertas</a><a href="#contato">Contato</a>
+        </div>
+      </nav>
+      <div class="hero">
+        <div class="eyebrow">Um lugar para pertencer</div>
+        <h1>Mais que uma igreja para frequentar. Uma família para pertencer.</h1>
+        <p>Um espaço de fé, comunhão e crescimento. Conheça nossa programação e venha caminhar com a gente.</p>
+        <div class="actions">
+          <a class="btn gold" href="#programacao">Conheça nossa programação</a>
+          <a class="btn outline" href="https://wa.me/5527981236174" target="_blank" rel="noopener">Fale conosco no WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <div class="quick">
+        <a href="#programacao"><span>📅</span>Programação</a>
+        <a href="https://maps.app.goo.gl/JkHu72XreUDgsQxEA" target="_blank" rel="noopener"><span>📍</span>Como chegar</a>
+        <a href="https://youtube.com/@igrejabatistamorada?si=uWEG65jJidd1MH-B" target="_blank" rel="noopener"><span>▶️</span>YouTube</a>
+        <a href="#contribua"><span>💛</span>Dízimos e ofertas</a>
+      </div>
+
+      <section id="programacao">
+        <div class="section-head"><div class="eyebrow">Esteja com a gente</div><h2>Nossa programação</h2><p>Reserve esse tempo para estar em comunhão, aprender e celebrar.</p></div>
+        <div class="cards">
+          <article class="card"><div class="icon">📖</div><h3>Escola Bíblica Dominical (EBD)</h3><p>Domingo</p><div class="time">09h</div></article>
+          <article class="card"><div class="icon">🙌</div><h3>Celebração Principal</h3><p>Domingo</p><div class="time">19h</div></article>
+        </div>
+      </section>
+
+      <section id="contribua">
+        <div class="donate">
+          <div><div class="eyebrow">Generosidade e gratidão</div><h2>Dízimos e ofertas</h2><p>Sua contribuição ajuda a sustentar o trabalho da igreja e os projetos que servem à nossa comunidade.</p><div class="notice">Chave Pix (CNPJ): <strong>30.961.627/0001-70</strong></div>
+            <button class="btn gold" type="button" onclick="copiarPix()" style="margin-top:14px;cursor:pointer">Copiar chave Pix</button>
+            <div class="notice" id="pix-feedback" aria-live="polite">Confira os dados do destinatário no aplicativo do seu banco antes de confirmar a transferência.</div></div>
+          <a class="btn outline" href="https://wa.me/5527981236174?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20d%C3%ADzimos%20e%20ofertas." target="_blank" rel="noopener">Falar sobre contribuição</a>
+        </div>
+      </section>
+
+      <section id="contato">
+        <div class="section-head"><div class="eyebrow">Estamos de portas abertas</div><h2>Venha nos visitar</h2><p>Será muito bom receber você e sua família.</p></div>
+        <div class="contact-grid">
+          <div class="card"><div class="icon">📍</div><h3>Nosso endereço</h3><p class="address">R. Antônio Lisboa do Nascimento, 60<br>Goiabeiras, Vitória – ES<br>CEP 29075-060</p><div class="actions" style="margin-top:18px"><a class="btn gold" href="https://maps.app.goo.gl/JkHu72XreUDgsQxEA" target="_blank" rel="noopener">Abrir no Google Maps</a></div></div>
+          <div class="card"><div class="icon">💬</div><h3>Conecte-se com a Morada</h3><p>Acompanhe nossas mensagens, novidades e atividades.</p><div class="socials">
+            <a href="https://www.instagram.com/ibmorada/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://youtube.com/@igrejabatistamorada?si=uWEG65jJidd1MH-B" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://www.facebook.com/share/19sh4ZirqJ/" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://wa.me/5527981236174" target="_blank" rel="noopener">WhatsApp</a>
+          </div></div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer><strong>Igreja Batista Morada de Camburi</strong><br>Uma família para pertencer.<br>© <span id="year"></span> — Todos os direitos reservados.</footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    function copiarPix(){
+      const chave = '30961627000170';
+      const feedback = document.getElementById('pix-feedback');
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(chave).then(() => {
+          feedback.textContent = 'Chave Pix copiada. Confira o destinatário no seu banco antes de pagar.';
+        }).catch(() => {
+          feedback.textContent = 'Não foi possível copiar automaticamente. Copie a chave: 30961627000170';
+        });
+      } else {
+        feedback.textContent = 'Copie a chave Pix: 30961627000170';
+      }
+    }
+    </script>
+</body>
+</html>
